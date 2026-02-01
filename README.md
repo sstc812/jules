@@ -1,2 +1,2 @@
 # jules
-Julesから追記
+JULESから追記
